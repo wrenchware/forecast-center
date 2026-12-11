@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+  <defs>
+    <linearGradient id="sun" x1=".15" x2=".65" y2=".96">
+      <stop stop-color="#fff29e"/>
+      <stop offset=".4" stop-color="#ffbe29"/>
+      <stop offset="1" stop-color="#ff7209"/>
+    </linearGradient>
+    <linearGradient id="glass" x1=".34" x2=".58" y2="1">
+      <stop stop-color="#eefaff"/>
+      <stop offset=".54" stop-color="#c5e6ff"/>
+      <stop offset="1" stop-color="#8dc7fa"/>
+    </linearGradient>
+    <linearGradient id="overlap" x1=".4" x2=".52" y2=".8">
+      <stop stop-color="#fff5d7"/>
+      <stop offset=".53" stop-color="#ffe1b0"/>
+      <stop offset="1" stop-color="#d8dff6"/>
+    </linearGradient>
+    <path id="cloud" d="M46 169a36 36 0 0 1-5-71 47 47 0 0 1 90-4 38 38 0 1 1 11 75Z"/>
+    <clipPath id="disk"><circle cx="120" cy="76" r="58"/></clipPath>
+    <linearGradient id="rim" x2=".28" y2="1">
+      <stop stop-color="#fff"/>
+      <stop offset=".6" stop-color="#fff" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#e6f7ff" stop-opacity=".9"/>
+    </linearGradient>
+  </defs>
+  <circle cx="120" cy="76" r="58" fill="url(#sun)"/>
+  <circle cx="120" cy="76" r="57" fill="none" stroke="url(#rim)" stroke-width="2" stroke-opacity=".32"/>
+  <use href="#cloud" fill="url(#glass)"/>
+  <use href="#cloud" fill="url(#overlap)" clip-path="url(#disk)"/>
+  <use href="#cloud" fill="none" stroke="url(#rim)" stroke-width="2"/>
+</svg>
